@@ -566,6 +566,75 @@
                 ]
 
              }
+          , 
+          { 
+             "id":"odp1795667707620", 
+             "title":"AgentStack_EmptyState_Dashboard", 
+             "url":"OneTeradata/en/odp1795667707620.md", 
+             "children":[
+                { 
+                   "id":"veh1795667802167", 
+                   "title":"AgentStack_Dashboard_BuildAnAgent", 
+                   "url":"OneTeradata/en/veh1795667802167.md"
+                   }
+                , 
+                { 
+                   "id":"obh1795668025014", 
+                   "title":"AgentStack_AgentsList_and_Filters", 
+                   "url":"OneTeradata/en/obh1795668025014.md"
+                   }
+                , 
+                { 
+                   "id":"xex1795668557273", 
+                   "title":"AgentStack_ImportAgent_FileUploaded", 
+                   "url":"OneTeradata/en/xex1795668557273.md"
+                   }
+                , 
+                { 
+                   "id":"qqa1795668633890", 
+                   "title":"AgentStack_FileUpload_Metadata", 
+                   "url":"OneTeradata/en/qqa1795668633890.md"
+                   }
+                , 
+                { 
+                   "id":"ezt1795670329650", 
+                   "title":"AgentStack_Eval_CreateExperiment_Summary", 
+                   "url":"OneTeradata/en/ezt1795670329650.md"
+                   }
+                , 
+                { 
+                   "id":"yxu1795672475814", 
+                   "title":"AgentStack_CreateDataSet_Generate", 
+                   "url":"OneTeradata/en/yxu1795672475814.md"
+                   }
+                , 
+                { 
+                   "id":"gan1795673211274", 
+                   "title":"AgentStack_Deployments_List", 
+                   "url":"OneTeradata/en/gan1795673211274.md"
+                   }
+                , 
+                { 
+                   "id":"dya1795673382003", 
+                   "title":"AgentStack_Deployment_Schedule", 
+                   "url":"OneTeradata/en/dya1795673382003.md"
+                   }
+                , 
+                { 
+                   "id":"twt1795673561137", 
+                   "title":"AgentStack_Deployment_Scheduled_OnDemand", 
+                   "url":"OneTeradata/en/twt1795673561137.md"
+                   }
+                , 
+                { 
+                   "id":"fbd1795673716751", 
+                   "title":"AgentStack_EventDriven_Connectors", 
+                   "url":"OneTeradata/en/fbd1795673716751.md"
+                   }
+
+                ]
+
+             }
 
           ]
 
@@ -811,6 +880,12 @@
                    "title":"Deployment Summary", 
                    "url":"OneTeradata/en/oqg1792749497777.md"
                    }
+                , 
+                { 
+                   "id":"mcp-server-deployed-mcp-server-overview", 
+                   "title":"View MCP Server Details", 
+                   "url":"OneTeradata/en/njx1795007287123.md"
+                   }
 
                 ]
 
@@ -818,6 +893,63 @@
 
           ]
 
+       }
+    , 
+    { 
+       "id":"editor-explanation-work-with-explorer-help", 
+       "title":"Explorer", 
+       "url":"OneTeradata/en/gvu1794596612458.md", 
+       "children":[
+          { 
+             "id":"explorer-explanation-manage-workspace-assets-help", 
+             "title":"Manage Workspace Assets", 
+             "url":"OneTeradata/en/yzs1794610899692.md"
+             }
+          , 
+          { 
+             "id":"explorer-explanation-settings-help", 
+             "title":"Settings", 
+             "url":"OneTeradata/en/geq1794611115535.md"
+             }
+          , 
+          { 
+             "id":"explorer-explanation-workspace-settings-help", 
+             "title":"Workspace Settings", 
+             "url":"OneTeradata/en/tfj1794611240335.md"
+             }
+          , 
+          { 
+             "id":"explorer-explanation-workspace-settings-identity-help", 
+             "title":"Workspace Settings Identity", 
+             "url":"OneTeradata/en/xls1794611372892.md"
+             }
+          , 
+          { 
+             "id":"explorer-explanation-workspace-settings-access-management-help", 
+             "title":"Workspace Settings Access Management", 
+             "url":"OneTeradata/en/kfg1794611539454.md"
+             }
+          , 
+          { 
+             "id":"explorer-explanation-workspace-settings-storage-help", 
+             "title":"Workspace Settings Storage", 
+             "url":"OneTeradata/en/yuw1794611669080.md"
+             }
+          , 
+          { 
+             "id":"explorer-explanation-learn-more-ai-studio-access-management-help", 
+             "title":"Learn More", 
+             "url":"OneTeradata/en/yda1794612915856.md"
+             }
+
+          ]
+
+       }
+    , 
+    { 
+       "id":"editor-explanation-work-with-editor-help", 
+       "title":"Editor", 
+       "url":"OneTeradata/en/bak1794596640781.md"
        }
 
     ]
