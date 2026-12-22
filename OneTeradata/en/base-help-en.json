@@ -898,47 +898,74 @@
     { 
        "id":"editor-explanation-work-with-explorer-help", 
        "title":"Explorer", 
+       "description":"Find, organize, and share your workspace resources", 
        "url":"OneTeradata/en/gvu1794596612458.md", 
        "children":[
           { 
              "id":"explorer-explanation-manage-workspace-assets-help", 
-             "title":"Manage Workspace Assets", 
+             "title":"Manage Workspace in Explorer", 
+             "description":"Access and manage workspace options in Explorer", 
              "url":"OneTeradata/en/yzs1794610899692.md"
              }
           , 
           { 
+             "id":"tgn1797314909360", 
+             "title":"Manage Workspace Options", 
+             "description":"Browse, share, and manage your workspace resources", 
+             "url":"OneTeradata/en/tgn1797314909360.md"
+             }
+          , 
+          { 
              "id":"explorer-explanation-settings-help", 
-             "title":"Settings", 
-             "url":"OneTeradata/en/geq1794611115535.md"
+             "title":"Manage Account Settings in Explorer", 
+             "description":"View account information and manage application preferences", 
+             "url":"OneTeradata/en/geq1794611115535.md", 
+             "children":[
+                { 
+                   "id":"yta1797316305730", 
+                   "title":"View and Manage Account Settings", 
+                   "url":"OneTeradata/en/yta1797316305730.md"
+                   }
+
+                ]
+
              }
           , 
           { 
              "id":"explorer-explanation-workspace-settings-help", 
-             "title":"Workspace Settings", 
-             "url":"OneTeradata/en/tfj1794611240335.md"
-             }
-          , 
-          { 
-             "id":"explorer-explanation-workspace-settings-identity-help", 
-             "title":"Workspace Settings Identity", 
-             "url":"OneTeradata/en/xls1794611372892.md"
+             "title":"Manage Workspace Settings in Explorer", 
+             "description":"Manage workspace identity, access, and storage settings", 
+             "url":"OneTeradata/en/tfj1794611240335.md", 
+             "children":[
+                { 
+                   "id":"explorer-explanation-workspace-settings-identity-help", 
+                   "title":"Manage Workspace Identity", 
+                   "description":"Manage workspace details or delete the workspace", 
+                   "url":"OneTeradata/en/xls1794611372892.md"
+                   }
+
+                ]
+
              }
           , 
           { 
              "id":"explorer-explanation-workspace-settings-access-management-help", 
              "title":"Workspace Settings Access Management", 
+             "description":"View, add, and manage users in a workspace", 
              "url":"OneTeradata/en/kfg1794611539454.md"
              }
           , 
           { 
              "id":"explorer-explanation-workspace-settings-storage-help", 
              "title":"Workspace Settings Storage", 
+             "description":"View workspace storage usage, identify large files, and manage them", 
              "url":"OneTeradata/en/yuw1794611669080.md"
              }
           , 
           { 
              "id":"explorer-explanation-learn-more-ai-studio-access-management-help", 
              "title":"Learn More", 
+             "description":"Learn about member roles", 
              "url":"OneTeradata/en/yda1794612915856.md"
              }
 
@@ -949,7 +976,25 @@
     { 
        "id":"editor-explanation-work-with-editor-help", 
        "title":"Editor", 
-       "url":"OneTeradata/en/bak1794596640781.md"
+       "description":"Create, edit, and manage notebooks in workspaces", 
+       "url":"OneTeradata/en/bak1794596640781.md", 
+       "children":[
+          { 
+             "id":"fhc1797326278745", 
+             "title":"Manage Workspace Assets in Editor", 
+             "description":"Create, upload, and organize your workspace assets", 
+             "url":"OneTeradata/en/fhc1797326278745.md"
+             }
+          , 
+          { 
+             "id":"izk1797327058866", 
+             "title":"Use Tera in Editor", 
+             "description":"Get AI assistance while working in Editor", 
+             "url":"OneTeradata/en/izk1797327058866.md"
+             }
+
+          ]
+
        }
 
     ]
